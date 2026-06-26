@@ -1,0 +1,6 @@
+name = "TableGen"
+grammar = "tablegen"
+path_suffixes = ["td", "tdinc"]
+line_comments = ["// "]
+tab_size = 2
+hard_tabs = false

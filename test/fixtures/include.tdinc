@@ -1,0 +1,3 @@
+class ExtraTraits<list<Trait> traits> {
+  list<Trait> value = traits;
+}
