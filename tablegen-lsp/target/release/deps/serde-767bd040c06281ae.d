@@ -1,0 +1,14 @@
+/home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/target/release/deps/serde-767bd040c06281ae.d: /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/target/release/build/serde-1ddf8bfdf8757bba/out/private.rs
+
+/home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/target/release/deps/libserde-767bd040c06281ae.rlib: /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/target/release/build/serde-1ddf8bfdf8757bba/out/private.rs
+
+/home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/target/release/deps/libserde-767bd040c06281ae.rmeta: /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/target/release/build/serde-1ddf8bfdf8757bba/out/private.rs
+
+/home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/xuehua/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/target/release/build/serde-1ddf8bfdf8757bba/out/private.rs:
+
+# env-dep:OUT_DIR=/home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/target/release/build/serde-1ddf8bfdf8757bba/out

@@ -4,8 +4,12 @@ version = "0.0.1"
 schema_version = 1
 authors = ["xuehua"]
 description = "MLIR TableGen syntax highlighting for Zed"
-repository = "https://github.com/xuehua/tablegen-zed-ext"
+repository = "https://github.com/yxh139270/tablegen-zed-ext"
 
 [grammars.tablegen]
 repository = "https://github.com/Flakebi/tree-sitter-tablegen"
 rev = "3e9c4822ab5cdcccf4f8aa9dcd42117f736d51d9"
+
+[language_servers.tablegen-lsp]
+name = "TableGen LSP"
+languages = ["TableGen"]

@@ -1,0 +1,1 @@
+/home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/target/release/libtablegen_lsp.rlib: /home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/src/goto_definition.rs /home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/src/index.rs /home/xuehua/private-project/tablegen-zed-ext/tablegen-lsp/src/lib.rs
