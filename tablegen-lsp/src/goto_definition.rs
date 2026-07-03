@@ -18,12 +18,16 @@ pub fn definition_for_name(index: &SymbolIndex, name: &str) -> Option<Location> 
     })
 }
 
-pub fn definition_for_position(index: &SymbolIndex, uri: &Url, position: Position) -> Option<Location> {
+pub fn symbol_for_position(uri: &Url, position: Position) -> Option<String> {
     let path = uri.to_file_path().ok()?;
     let source = fs::read_to_string(path).ok()?;
     let line = source.lines().nth(position.line as usize)?;
-    let name = symbol_at_position(line, position.character as usize)?;
-    definition_for_name(index, name)
+    Some(symbol_at_position(line, position.character as usize)?.to_string())
+}
+
+pub fn definition_for_position(index: &SymbolIndex, uri: &Url, position: Position) -> Option<Location> {
+    let name = symbol_for_position(uri, position)?;
+    definition_for_name(index, &name)
 }
 
 fn symbol_at_position(line: &str, character: usize) -> Option<&str> {

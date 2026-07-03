@@ -25,6 +25,9 @@
 (multiclass
   (identifier) @type)
 
+(parent_class_list
+  (identifier) @type)
+
 (template_arg
   (identifier) @variable.parameter)
 
